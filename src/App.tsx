@@ -1,12 +1,13 @@
-import { EmployeeTree } from './components/EmployeeTree';
+import { Form } from "./components/Form/Form";
+import { Transaction } from "./components/Transaction/Transaction";
 
 function App() {
   return (
     <div className="app">
-      <h1>React Interview Challenge</h1>
-      <EmployeeTree />
+      <Transaction />
+      <Form />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
